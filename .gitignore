@@ -1,0 +1,7 @@
+cat > .gitignore << 'EOF'
+*.o
+a.out
+*.mp3
+*.wav
+*.tmp
+EOF
